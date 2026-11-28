@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — The Great Turkey Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #2e2012;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+  }
+  #game {
+    display: block;
+    touch-action: none;
+    background: #f2a65e;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.55);
+    border-radius: 6px;
+  }
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  #help {
+    position: fixed;
+    left: 14px;
+    bottom: 10px;
+    color: rgba(255, 243, 196, 0.75);
+    font-size: 13px;
+    font-family: Georgia, serif;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1152" height="768" aria-label="Gobble Dash: a turkey escapes Farmer Hank across the farmyard and the kitchen to the Freedom Fence"></canvas>
+<p id="status" role="status" aria-live="polite">Gobble Dash loaded. Press Enter to run.</p>
+<p id="help">Gobble Dash — ↑ ↓ lane · SPACE jump · hold C crouch &amp; hide · P pause · M mute</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
