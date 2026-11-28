@@ -200,8 +200,7 @@ export function drawTitleScreen(ctx, best, timeS) {
   ctx.fillText('P  pause · M  mute · ENTER  start', 576, 504);
   ctx.fillStyle = '#ffd65a';
   ctx.font = 'bold 26px Georgia, serif';
-  const blinkOn = Math.floor(timeS * 1.6) % 2 === 0;
-  if (blinkOn === true) ctx.fillText('PRESS ENTER OR CLICK TO RUN', 576, 580);
+  ctx.fillText('PRESS ENTER OR CLICK TO RUN', 576, 580);
   if (best > 0) {
     ctx.fillStyle = '#fff3c4';
     ctx.font = '18px Georgia, serif';

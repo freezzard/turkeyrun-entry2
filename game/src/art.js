@@ -139,9 +139,6 @@ function drawKitchenProps(ctx, scrollPx) {
   for (let tile = 0; tile < 12; tile += 1) {
     ctx.fillRect(tile * 100, 180, 46, 120);
   }
-  ctx.fillStyle = '#3a2412';
-  ctx.font = 'bold 26px Georgia, serif';
-  ctx.fillText('~ THE KITCHEN ~', 60, 60);
 }
 
 // The turkey: squash-and-stretch on the body, a fanning tail, legs that run.

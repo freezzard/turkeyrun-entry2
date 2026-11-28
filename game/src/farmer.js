@@ -12,8 +12,8 @@ const SEARCH_LANE_S = 0.9;
 const LUNGE_S = 0.5;
 const PANT_S = 1.4;
 const SPOT_PAUSE_S = 0.4;
-const GAP_DISPLAY_M = 16;
-const GAP_DISPLAY_PX_PER_M = 16;
+const GAP_DISPLAY_M = 14;
+const GAP_DISPLAY_PX_PER_M = 11;
 
 export function makeHank(gobbleRng, gobbleAudio) {
   const state = {
@@ -102,7 +102,7 @@ export function makeHank(gobbleRng, gobbleAudio) {
     const gapPx = shownGap * GAP_DISPLAY_PX_PER_M;
     const lungePush = state.pose === 'lunge' ? 46 : 0;
     const searchDrift = state.pose === 'search' ? Math.sin(world.state.timeS * 2.2) * 12 : 0;
-    const x = TURKEY_X - 110 - gapPx + lungePush + searchDrift;
+    const x = TURKEY_X - 90 - gapPx + lungePush + searchDrift;
     return x;
   };
 
